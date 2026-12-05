@@ -1,0 +1,19 @@
+{
+  "style_id": "minimalist_vector_v1",
+  "description": "2D vector animation style, minimalist explainer animation",
+  "style_tags": [
+    "2d vector animation style",
+    "minimalist explainer animation",
+    "characters with solid black heads",
+    "solid black limbs",
+    "blank white oval eyes with no pupils or irises",
+    "small white mouth shape",
+    "expressive white cartoon eyes and mouths",
+    "colorful outfits",
+    "clean vector background",
+    "soft lighting",
+    "flat colors with subtle shading",
+    "16:9 composition"
+  ],
+  "notes": "Los ojos deben describirse siempre en positivo como 'blank white oval eyes with no pupils or irises'. Nunca usar negative prompt porque la API de Cloudflare no lo soporta."
+}

@@ -1,0 +1,23 @@
+{
+  "chapter_id": "ch02",
+  "title": "Que pasaria si fueras el unico hombre en la antigua esparta",
+  "guion": "Eres una persona en la antigua Esparta. De pronto eres rodeado por los soldados. Desconfiados por tu aspecto y ropa extraña, te rindes y accedes a cooperar con ellos.",
+  "narracion": "Llegaste a Esparta sin saber lo que te esperaba. Caminabas por sus calles cuando, de pronto, los soldados te rodearon. Desconfiados por tu aspecto y tu ropa extraña, no te quedó otra opción que rendirte y aceptar cooperar con ellos.",
+  "scenes": [
+    {
+      "scene_id": "ch02_s01",
+      "narration_excerpt": "Eres una persona en la antigua Esparta.",
+      "visual_prompt": "a lone traveler standing at the entrance of an ancient Spartan city, wide establishing shot, Greek stone architecture with columns and statues in the background, dusty road underfoot, warm late afternoon sunlight casting long shadows, the traveler looking around with curiosity, full body visible"
+    },
+    {
+      "scene_id": "ch02_s02",
+      "narration_excerpt": "De pronto eres rodeado por los soldados.",
+      "visual_prompt": "the lone traveler standing in the center of a dusty Spartan courtyard, surrounded in a circle by five armored female Spartan soldiers with red cloaks and bronze helmets, spears pointed inward toward the traveler, tense confrontation, low angle medium shot, harsh midday sunlight, dust particles suspended in the air"
+    },
+    {
+      "scene_id": "ch02_s03",
+      "narration_excerpt": "Desconfiados por tu aspecto y ropa extraña, te rindes y accedes a cooperar con ellos.",
+      "visual_prompt": "close-up medium shot of the lone traveler with both hands raised in a gesture of surrender, head slightly bowed, standing in front of two skeptical female Spartan soldiers who are looking down at the traveler with narrowed postures, one female soldier with an extended hand as if demanding cooperation, soft late afternoon light, shallow background showing Spartan stone walls"
+    }
+  ]
+}
